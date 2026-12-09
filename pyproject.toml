@@ -1,0 +1,13 @@
+[build-system]
+requires = ["cmeel"]
+build-backend = "cmeel.build"
+
+[project]
+name = "pyqontrol"
+version = "0.3.0"
+description = "Python qontrol package"
+license = { text = "BSD-2-Clause" }
+dependencies = [
+    "pin>=3.8.0",
+    "numpy>=1.20"
+]
