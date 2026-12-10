@@ -1,6 +1,6 @@
 **I-  Installation des bibliothèques**
 
-
+https://auctus-team.gitlabpages.inria.fr/components/control/qontrol/installation.html
 
 **II-  Suivi de trajectoire**
 
